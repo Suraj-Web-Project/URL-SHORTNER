@@ -1,0 +1,5 @@
+ POST - First we send the url -------- http://localhost:8001/url in the body { "url": "https://linkedin.com"}
+ GET - we get the response from server  ------ http://localhost:8001/(wRMXrDHk) "id of sending url"
+ POST -  For showing analytics of url -------  http://localhost:8001/url/analytics/tb8wu01f
+
+Then install ejs for server side rendering
